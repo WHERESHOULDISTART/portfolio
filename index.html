@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Priyanshu Thakur</title>
+<meta name="claude:search" content="Portfolio of Priyanshu Thakur, Vancouver: browser games, small business websites, music, motion and reels, with some design and software. Soft colour clouds, full-screen games and a turning ring of video tiles. Visitors play the games, open the sites, listen to songs and watch the videos.">
+<meta name="description" content="Games, websites, music and video by Priyanshu Thakur, Vancouver.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Priyanshu Thakur">
+<meta property="og:description" content="Games, websites, music and video.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#top" class="me">Priyanshu Thakur</a>
+  <nav aria-label="Main"><a href="#games">Games</a><a href="#sites">Websites</a><a href="#music">Music</a><a href="#motion">Motion</a><a href="#reels">Reels</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<section id="hero" class="cloud">
+  <i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i>
+  <h1>Priyanshu Thakur</h1>
+  <p>I make games, websites, music and videos.</p>
+</section>
+
+<section id="games" aria-label="Games"></section>
+
+<section id="sites" class="pad">
+  <h2>Websites</h2>
+  <div class="sw"><div id="names"></div><a id="view" target="_blank" rel="noopener"></a></div>
+</section>
+
+<section id="music" aria-label="Music">
+  <article class="song"><video class="loop" src="media/session.mp4" poster="media/session.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img src="media/mashoor.jpg" alt="Mashoor cover" loading="lazy"><h3>Mashoor</h3><p>Psyfer. Explicit.</p><a class="btn" href="https://www.youtube.com/watch?v=U8uTp9TtTak" target="_blank" rel="noopener">Listen<span class="sr"> to Mashoor</span></a></article>
+  <article class="song him"><img class="bg" src="media/beas.jpg" alt="" loading="lazy">
+    <img src="media/himkalash.jpg" alt="Himkalash Freestyle cover" loading="lazy"><h3>Himkalash Freestyle</h3><p>Psyfer. Explicit.</p><a class="btn" href="https://www.youtube.com/watch?v=ZdFtkeX_TMk" target="_blank" rel="noopener">Listen<span class="sr"> to Himkalash Freestyle</span></a></article>
+</section>
+
+<section id="motion" class="pad">
+  <h2>Motion</h2>
+  <div class="bento">
+    <figure class="a"><div class="type" aria-hidden="true"><b>ZIDD</b><b>SABR</b><b>JEET</b></div><figcaption>Kinetic type</figcaption></figure>
+    <figure class="b"><button data-play="session.mp4" aria-label="Play the Mashoor session with sound"><img src="media/session.jpg" alt="Music software glowing magenta on black" loading="lazy"><span>Play</span></button><figcaption>Mashoor session</figcaption></figure>
+    <figure class="c"><div class="num" aria-hidden="true"><b id="num">96%</b></div><figcaption>Number stories</figcaption></figure>
+    <figure class="d"><div class="tri" aria-hidden="true"><svg viewBox="0 0 200 150"><path pathLength="1" d="M100 18L178 130"/><path pathLength="1" d="M178 130H22"/><path pathLength="1" d="M22 130L100 18" class="r"/></svg></div><figcaption>Line animation</figcaption></figure>
+  </div>
+</section>
+
+<section id="reels" class="cloud" aria-label="Reels">
+  <i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i>
+  <div id="ring" tabindex="0" role="group" aria-label="Six reels on a ring. Use the left and right arrow keys to turn it."><h2>Gym<br>reels</h2></div>
+  <div class="now"><div><h3 id="rn"></h3><p id="rt"></p></div><div class="ctl"><button id="prev">Back</button><button id="playr">Play with sound</button><button id="next">Next</button></div></div>
+</section>
+
+<section id="design" class="pad">
+  <h2>Design</h2>
+  <div class="grid three">
+    <figure><img src="media/rapclub.jpg" alt="Poster reading New Events Coming Soon over a halftone mountain landscape" loading="lazy"><figcaption><h3>Rap Club CSU</h3><p>Event poster.</p></figcaption></figure>
+    <figure><img src="media/pahadi.svg" alt="Pahadi Golden Farm logo: a black hen whose tail is a snow peak" loading="lazy"><figcaption><h3>Pahadi Golden Farm</h3><p>Logo.</p></figcaption></figure>
+    <figure><img src="media/psyfer.jpg" alt="Stream thumbnail with a masked figure in front of a sunset" loading="lazy"><figcaption><h3>Psyfer_Games</h3><p>Stream thumbnail.</p></figcaption></figure>
+  </div>
+</section>
+
+<section id="code" class="pad">
+  <h2>Code</h2>
+  <ul>
+    <li><a href="https://github.com/WHERESHOULDISTART/realrole">RealRole</a> <span>Checks job postings for signs of a scam.</span></li>
+    <li><a href="https://github.com/WHERESHOULDISTART/clipforge">ClipForge</a> <span>Cuts long videos into captioned clips.</span></li>
+    <li><a href="https://github.com/WHERESHOULDISTART/it-servicedesk-ticketing-portfolio">Service desk tickets</a> <span>Practice tickets from a simulator.</span></li>
+    <li><a href="https://github.com/WHERESHOULDISTART/Helpdesk-SOP-Playbook">Help desk playbook</a> <span>Simulated incidents, step by step.</span></li>
+  </ul>
+  <p>I direct the ideas and design, and build the software with Claude, Anthropic’s AI assistant.</p>
+</section>
+</main>
+
+<footer id="contact" class="cloud">
+  <i class="c1"></i><i class="c2"></i><i class="c3"></i>
+  <h2>Contact</h2>
+  <p id="links"></p>
+  <p>Vancouver, Canada</p>
+</footer>
+
+<dialog id="dlg" aria-label="Video player"><video id="full" controls playsinline></video><button id="close">Close</button></dialog>
+<script src="app.js"></script>
+</body>
+</html>
